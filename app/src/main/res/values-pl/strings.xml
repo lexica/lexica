@@ -23,7 +23,7 @@
     <string name="pref_scoreType">Typ punktacji</string>
     <string name="word_length">Długość słowa</string>
     <string name="letter_points">Punty Liter</string>
-    <string name="pref_sounds">Włącz Dźwięki</string>
+    <string name="pref_sounds">Efekty dźwiękowe</string>
     <string name="dialog_about_title">O Lexica</string>
     <string name="dialog_about_content">Dotknij ekranu i przesuń palec do sąsiednich kwadratów, aby przeliterować słowa. Masz trzy minuty na znalezienie jak największej liczby słów. 
 \n
@@ -52,11 +52,11 @@
     <string name="high_score">Najlepszy wynik</string>
     <string name="pref_resetScores">Zresetuj najlepsze wyniki</string>
     <string name="high_scores_reset">Najlepsze wyniki zostały zresetowane.</string>
-    <string name="reset_scores_prompt">Czy na pewno chcesz zresetować wszystkie najlepsze wyniki dla wszystkich trybów gry do zera\?</string>
+    <string name="reset_scores_prompt">Czy na pewno chcesz wyzerować wszystkie najlepsze wyniki we wszystkich trybach gry? Tej operacji nie można cofnąć.</string>
     <string name="pref_breakdown">Pokaż podział długości słowa</string>
     <string name="pref_breakdown_summary">Niezależnie od tego, czy słowo się liczy, liczy się według długości słowa</string>
     <string name="pref_definitionProvider">Dostawca definicji</string>
-    <string name="pref_definitionProvider_summary">Wybierz dostawcę definicji, którego chcesz użyć. Jeśli wybrany dostawca nie jest zainstalowany, zostanie użyte źródło takie jak Wikisłownik.</string>
+    <string name="pref_definitionProvider_summary">Jeśli wybrany dostawca nie jest zainstalowany, użyte zostanie źródło online, np. Wikisłownik.</string>
     <string name="pref_definitionProvider_dialog">Wybierz dostawcę definicji</string>
     <string name="pref_hintMode">Tryb podpowiedzi</string>
     <string name="pref_hintMode_summary">Pokazuje liczbę słów, w których można użyć każdej litery</string>
@@ -169,4 +169,15 @@
     <string name="pref_dict_hr_HR" tools:keep="@string/pref_dict_hr">Chorwacki</string>
     <string name="pref_dict_tr" tools:keep="@string/pref_dict_tr">Turecki</string>
     <string name="pref_dict_fi" tools:keep="@string/pref_dict_fi">Fiński</string>
+    <string name="whats_new_support_description">Lexica jest i zawsze będzie darmowa i otwartoźródłowa.\n\nMożesz okazać wsparcie i przyczynić się do jej dalszego rozwoju, przekazując darowiznę przez <a href="https://liberapay.com/Lexica">Liberapay</a> lub <a href="https://github.com/sponsors/pserwylo">GitHub Sponsors</a>.</string>
+    <string name="invalid_multiplayer_link">Otrzymano nieprawidłowy link do gry wieloosobowej/udostępnienia, nie można dołączyć do gry. Upewnijcie się, że oboje macie najnowszą wersję Lexiki.</string>
+    <string name="whats_new_sharing_description">Po zakończeniu gry możesz teraz udostępnić planszę znajomym i rzucić im wyzwanie, by pobili Twój wynik.\n\nTo podobne do gry wieloosobowej, ale na te chwile, gdy zagrałeś na szczególnie ciekawej lub trudnej planszy, która spodoba się znajomym.\n\nJak zawsze <a href="https://github.com/lexica/lexica/issues">czekamy na opinie</a>, jak ulepszyć tę funkcję.</string>
+    <string name="invite__multiplayer__description">Zaproszono cię do gry wieloosobowej w Lexikę:</string>
+    <string name="invite__multiplayer__game_offline">Chcesz zagrać offline? Spróbuj z kartką i długopisem:</string>
+    <string name="invite__challenge__description">Mój wynik na tej planszy Lexiki: %1$d słów i %2$d pkt. Pobijesz go?</string>
+    <string name="multiplayer__toggle_qr_web">Pokaż kod QR\nwersji web</string>
+    <string name="whats_new_web_lexica_description">Specjalne podziękowania dla @MattRCole za ogromny wysiłek włożony w stworzenie tej wersji!\n\nZaproszenia do gry wieloosobowej zawierają teraz linki do nowej (beta) wersji web dla osób bez urządzeń z Androidem. Kod QR pokazywany przy rozpoczęciu nowej gry wieloosobowej może też pokazywać adres wersji web.</string>
+    <string name="time_limit_must_be_set">Trzeba ustawić limit czasu</string>
+    <string name="max_time_limit">Maksymalny limit czasu to 30 dni (43200 minut)</string>
+    <string name="time_limit_too_short">Za krótki limit czasu</string>
 </resources>
