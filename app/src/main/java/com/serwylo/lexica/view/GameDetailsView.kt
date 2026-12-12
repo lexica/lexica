@@ -13,7 +13,7 @@ import com.serwylo.lexica.lang.Language
 import com.serwylo.lexica.lang.LanguageLabel
 import kotlin.math.sqrt
 
-@SuppressLint("NewApi") // JVMOverloads will ensure we have non-new-API compatability.
+@SuppressLint("NewApi") // JVMOverloads will ensure we have non-new-API compatibility.
 class GameDetailsView @JvmOverloads constructor(
     context: Context,
     attrs: AttributeSet? = null,
