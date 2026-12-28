@@ -1,9 +1,14 @@
-A word game where you have to find as many words as possible on a grid of random letters, in a limited time.
+Un gioco di parole dove i giocatori trovano più parole possibili su una griglia di lettere casuali in un determinato tempo.
 
-This is a fork of the unmaintained <a href="https://play.google.com/store/apps/details?id=net.healeys.lexic">Lexic</a> which:
+Scegli tra molti dizionari internazionali, per una combinazione totale di milioni di parole.
 
- * Supports multiple different languages
- * Adds newer scoring options
- * Adds minor improvements to the UI
- * Has better support for high resolution screens
- * Removes the unsupported multiplayer options
+Gioca contro gli amici nella modalità multi giocatore, inviandogli sfide offline via SMS/Email/QR code/etc.
+
+Costruisci le tue regole con le modalità personalizzate:
+ * 4x4, 5x5, e 6x6 come dimensioni tabelle
+ * Differenti durate
+ * Vari modi di punteggio e consigli
+
+Completamente open source. No pubblicità. No acquisti in-app . No tracciamento. Mai.
+
+Per favore supporta sviluppi futuri su GitHub sponsors o Liberapay.
